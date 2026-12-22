@@ -1,3 +1,1 @@
-print("hii")
-
-print("Hello, World!")
+print("main")
